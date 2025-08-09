@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sổ Tay Học Ngoại Ngữ</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="notebook-container">
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <button class="flag-btn active" data-lang="en" title="Tiếng Anh">
+                🇺🇸
+            </button>
+            <button class="flag-btn" data-lang="ja" title="Tiếng Nhật">
+                🇯🇵
+            </button>
+            <button class="flag-btn" data-lang="ko" title="Tiếng Hàn">
+                🇰🇷
+            </button>
+            <button class="flag-btn" data-lang="zh" title="Tiếng Trung">
+                🇨🇳
+            </button>
+        </div>
+
+        <!-- Notebook -->
+        <div class="notebook">
+            <!-- Notebook Cover -->
+            <div class="notebook-cover">
+                <div class="cover-content">
+                    <h1 class="notebook-title">
+                        <i class="fas fa-book-open"></i>
+                        Sổ Tay Học Ngoại Ngữ
+                    </h1>
+                    <p class="notebook-subtitle">Language Learning Notebook</p>
+                </div>
+            </div>
+
+            <!-- Notebook Pages -->
+            <div class="notebook-pages">
+                <!-- Page Navigation -->
+                <div class="page-nav">
+                    <button class="page-nav-btn prev-page" id="prevPage">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="page-nav-btn next-page" id="nextPage">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="page-nav-btn backup-btn" id="exportBtn" title="Xuất dữ liệu">
+                        <i class="fas fa-download"></i>
+                    </button>
+                    <button class="page-nav-btn backup-btn" id="importBtn" title="Nhập dữ liệu">
+                        <i class="fas fa-upload"></i>
+                    </button>
+                </div>
+
+                <!-- Pages Container -->
+                <div class="pages-container" id="pagesContainer">
+                    <!-- Page 1: Left and Right -->
+                    <div class="page-pair">
+                        <div class="page left-page active" data-page="1">
+                            <div class="page-header">
+                                <h2 class="page-title" id="page1Title">
+                                    <i class="fas fa-language"></i>
+                                    Từ Vựng
+                                </h2>
+                                <div class="page-actions">
+                                    <div class="search-box">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" id="searchInput1" placeholder="Tìm kiếm...">
+                                    </div>
+                                    <button class="add-btn" id="addBtn1">
+                                        <i class="fas fa-plus"></i>
+                                        Thêm Từ Vựng
+                                    </button>
+                                    <button class="add-btn" id="addGrammarBtn1">
+                                        <i class="fas fa-plus"></i>
+                                        Thêm Ngữ Pháp
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="page-content">
+                                <div class="lined-paper">
+                                    <div class="items-list" id="itemsList1">
+                                        <!-- Items will be added here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="page right-page active" data-page="2">
+                            <div class="page-header">
+                                <h2 class="page-title" id="page2Title">
+                                    <i class="fas fa-language"></i>
+                                    Từ Vựng
+                                </h2>
+                                <div class="page-actions">
+                                    <div class="search-box">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" id="searchInput2" placeholder="Tìm kiếm...">
+                                    </div>
+                                    <button class="add-btn" id="addBtn2">
+                                        <i class="fas fa-plus"></i>
+                                        Thêm Từ Vựng
+                                    </button>
+                                    <button class="add-btn" id="addGrammarBtn2">
+                                        <i class="fas fa-plus"></i>
+                                        Thêm Ngữ Pháp
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="page-content">
+                                <div class="lined-paper">
+                                    <div class="items-list" id="itemsList2">
+                                        <!-- Items will be added here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden file input for import -->
+    <input type="file" id="importFile" accept=".json" style="display: none;">
+
+    <!-- Modals -->
+    <!-- Vocabulary Modal -->
+    <div id="vocabularyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Thêm/Sửa Từ Vựng</h3>
+                <button class="close-btn" id="closeVocabModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="vocabularyForm">
+                <input type="hidden" id="vocabEditId" value="">
+                <div class="form-group">
+                    <label for="vietnameseWord">Từ tiếng Việt:</label>
+                    <input type="text" id="vietnameseWord" required>
+                </div>
+                <div class="form-group">
+                    <label for="foreignWord">Dịch sang <span id="currentLang">tiếng Anh</span>:</label>
+                    <input type="text" id="foreignWord" required>
+                </div>
+                <div class="form-group">
+                    <label for="exampleSentence">Câu mẫu (định dạng: Ngoại ngữ - Tiếng Việt):</label>
+                    <textarea id="exampleSentence" rows="3" placeholder="Ví dụ: Hello, how are you? - Xin chào, bạn khỏe không?"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" id="cancelVocabBtn">Hủy</button>
+                    <button type="submit" class="save-btn">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Grammar Modal -->
+    <div id="grammarModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Thêm/Sửa Ngữ Pháp</h3>
+                <button class="close-btn" id="closeGrammarModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="grammarForm">
+                <input type="hidden" id="grammarEditId" value="">
+                <div class="form-group">
+                    <label for="grammarTitle">Tiêu đề ngữ pháp:</label>
+                    <input type="text" id="grammarTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="grammarPattern">Mẫu câu <span id="currentLangGrammar">tiếng Anh</span>:</label>
+                    <textarea id="grammarPattern" rows="3" required placeholder="Nhập mẫu câu ngữ pháp..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="grammarExamples">Các câu mẫu (định dạng: Ngoại ngữ - Tiếng Việt, mỗi câu một dòng):</label>
+                    <textarea id="grammarExamples" rows="4" placeholder="Ví dụ:&#10;I go to school every day. - Tôi đi học mỗi ngày.&#10;She works in a hospital. - Cô ấy làm việc ở bệnh viện."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" id="cancelGrammarBtn">Hủy</button>
+                    <button type="submit" class="save-btn">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Languages Modal -->
+    <div id="editLanguagesModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Chỉnh Sửa Bản Dịch</h3>
+                <button class="close-btn" id="closeEditLanguagesModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="editLanguagesForm">
+                <input type="hidden" id="editItemId" value="">
+                <input type="hidden" id="editItemType" value="">
+                <div class="form-group">
+                    <label for="editVietnamese">Từ tiếng Việt:</label>
+                    <input type="text" id="editVietnamese" required>
+                </div>
+                <div class="languages-grid" id="languagesGrid">
+                    <!-- Language inputs will be generated here -->
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" id="cancelEditLanguagesBtn">Hủy</button>
+                    <button type="submit" class="save-btn">Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,242 @@
+{
+  "vocabulary": [
+    {
+      "id": 1704067200000,
+      "vietnamese": "Xin chào",
+      "translations": {
+        "en": "Hello",
+        "ja": "こんにちは",
+        "ko": "안녕하세요",
+        "zh": "你好"
+      },
+      "examples": {
+        "en": "Hello, how are you? - Xin chào, bạn khỏe không?",
+        "ja": "こんにちは、お元気ですか？ - Xin chào, bạn khỏe không?",
+        "ko": "안녕하세요, 어떻게 지내세요? - Xin chào, bạn khỏe không?",
+        "zh": "你好，你好吗？ - Xin chào, bạn khỏe không?"
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 1704067260000,
+      "vietnamese": "Cảm ơn",
+      "translations": {
+        "en": "Thank you",
+        "ja": "ありがとう",
+        "ko": "감사합니다",
+        "zh": "谢谢"
+      },
+      "examples": {
+        "en": "Thank you for your help. - Cảm ơn bạn đã giúp đỡ.",
+        "ja": "助けてくれてありがとう。 - Cảm ơn bạn đã giúp đỡ.",
+        "ko": "도와주셔서 감사합니다. - Cảm ơn bạn đã giúp đỡ.",
+        "zh": "谢谢你的帮助。 - Cảm ơn bạn đã giúp đỡ."
+      },
+      "createdAt": "2024-01-01T00:01:00.000Z"
+    },
+    {
+      "id": 1704067320000,
+      "vietnamese": "Tôi yêu bạn",
+      "translations": {
+        "en": "I love you",
+        "ja": "愛してる",
+        "ko": "사랑해요",
+        "zh": "我爱你"
+      },
+      "examples": {
+        "en": "I love you very much. - Tôi yêu bạn rất nhiều.",
+        "ja": "あなたをとても愛しています。 - Tôi yêu bạn rất nhiều.",
+        "ko": "당신을 정말 사랑해요. - Tôi yêu bạn rất nhiều.",
+        "zh": "我非常爱你。 - Tôi yêu bạn rất nhiều."
+      },
+      "createdAt": "2024-01-01T00:02:00.000Z"
+    },
+    {
+      "id": 1704067380000,
+      "vietnamese": "Học tập",
+      "translations": {
+        "en": "Study",
+        "ja": "勉強",
+        "ko": "공부",
+        "zh": "学习"
+      },
+      "examples": {
+        "en": "I like to study foreign languages. - Tôi thích học ngoại ngữ.",
+        "ja": "外国語を勉強するのが好きです。 - Tôi thích học ngoại ngữ.",
+        "ko": "외국어 공부하는 것을 좋아합니다. - Tôi thích học ngoại ngữ.",
+        "zh": "我喜欢学习外语。 - Tôi thích học ngoại ngữ."
+      },
+      "createdAt": "2024-01-01T00:03:00.000Z"
+    },
+    {
+      "id": 1704067440000,
+      "vietnamese": "Thức ăn",
+      "translations": {
+        "en": "Food",
+        "ja": "食べ物",
+        "ko": "음식",
+        "zh": "食物"
+      },
+      "examples": {
+        "en": "Vietnamese food is very delicious. - Thức ăn Việt Nam rất ngon.",
+        "ja": "ベトナム料理はとてもおいしいです。 - Thức ăn Việt Nam rất ngon.",
+        "ko": "베트남 음식은 정말 맛있습니다. - Thức ăn Việt Nam rất ngon.",
+        "zh": "越南菜很好吃。 - Thức ăn Việt Nam rất ngon."
+      },
+      "createdAt": "2024-01-01T00:04:00.000Z"
+    }
+  ],
+  "grammar": [
+    {
+      "id": 1704067500000,
+      "title": "Thì hiện tại đơn",
+      "patterns": {
+        "en": "Subject + Verb (s/es) + Object",
+        "ja": "主語 + 動詞 + 目的語",
+        "ko": "주어 + 동사 + 목적어",
+        "zh": "主语 + 动词 + 宾语"
+      },
+      "examples": {
+        "en": [
+          "I go to school every day. - Tôi đi học mỗi ngày.",
+          "She works in a hospital. - Cô ấy làm việc ở bệnh viện.",
+          "They play football on weekends. - Họ chơi bóng đá vào cuối tuần.",
+          "He likes coffee very much. - Anh ấy rất thích cà phê."
+        ],
+        "ja": [
+          "私は毎日学校に行きます。 - Tôi đi học mỗi ngày.",
+          "彼女は病院で働いています。 - Cô ấy làm việc ở bệnh viện.",
+          "彼らは週末にサッカーをします。 - Họ chơi bóng đá vào cuối tuần.",
+          "彼はコーヒーがとても好きです。 - Anh ấy rất thích cà phê."
+        ],
+        "ko": [
+          "나는 매일 학교에 갑니다. - Tôi đi học mỗi ngày.",
+          "그녀는 병원에서 일합니다. - Cô ấy làm việc ở bệnh viện.",
+          "그들은 주말에 축구를 합니다. - Họ chơi bóng đá vào cuối tuần.",
+          "그는 커피를 정말 좋아합니다. - Anh ấy rất thích cà phê."
+        ],
+        "zh": [
+          "我每天去学校。 - Tôi đi học mỗi ngày.",
+          "她在医院工作。 - Cô ấy làm việc ở bệnh viện.",
+          "他们周末踢足球。 - Họ chơi bóng đá vào cuối tuần.",
+          "他非常喜欢咖啡。 - Anh ấy rất thích cà phê."
+        ]
+      },
+      "createdAt": "2024-01-01T00:05:00.000Z"
+    },
+    {
+      "id": 1704067560000,
+      "title": "Câu hỏi với Do/Does",
+      "patterns": {
+        "en": "Do/Does + Subject + Verb (base form) + Object?",
+        "ja": "主語 + 動詞 + 目的語 + か？",
+        "ko": "주어 + 동사 + 목적어 + 까요?",
+        "zh": "主语 + 动词 + 宾语 + 吗？"
+      },
+      "examples": {
+        "en": [
+          "Do you like music? - Bạn có thích âm nhạc không?",
+          "Does she speak English? - Cô ấy có nói tiếng Anh không?",
+          "Do they live in Hanoi? - Họ có sống ở Hà Nội không?",
+          "Does he work here? - Anh ấy có làm việc ở đây không?"
+        ],
+        "ja": [
+          "あなたは音楽が好きですか？ - Bạn có thích âm nhạc không?",
+          "彼女は英語を話しますか？ - Cô ấy có nói tiếng Anh không?",
+          "彼らはハノイに住んでいますか？ - Họ có sống ở Hà Nội không?",
+          "彼はここで働いていますか？ - Anh ấy có làm việc ở đây không?"
+        ],
+        "ko": [
+          "당신은 음악을 좋아하나요? - Bạn có thích âm nhạc không?",
+          "그녀는 영어를 말하나요? - Cô ấy có nói tiếng Anh không?",
+          "그들은 하노이에 살고 있나요? - Họ có sống ở Hà Nội không?",
+          "그는 여기서 일하나요? - Anh ấy có làm việc ở đây không?"
+        ],
+        "zh": [
+          "你喜欢音乐吗？ - Bạn có thích âm nhạc không?",
+          "她说英语吗？ - Cô ấy có nói tiếng Anh không?",
+          "他们住在河内吗？ - Họ có sống ở Hà Nội không?",
+          "他在这里工作吗？ - Anh ấy có làm việc ở đây không?"
+        ]
+      },
+      "createdAt": "2024-01-01T00:06:00.000Z"
+    },
+    {
+      "id": 1704067620000,
+      "title": "Tính từ sở hữu",
+      "patterns": {
+        "en": "Subject + Possessive Adjective + Noun",
+        "ja": "主語 + 所有格 + 名詞",
+        "ko": "주어 + 소유격 + 명사",
+        "zh": "主语 + 所有格 + 名词"
+      },
+      "examples": {
+        "en": [
+          "This is my book. - Đây là sách của tôi.",
+          "Her car is red. - Xe hơi của cô ấy màu đỏ.",
+          "Their house is big. - Nhà của họ rất lớn.",
+          "Our teacher is kind. - Giáo viên của chúng tôi rất tốt bụng."
+        ],
+        "ja": [
+          "これは私の本です。 - Đây là sách của tôi.",
+          "彼女の車は赤いです。 - Xe hơi của cô ấy màu đỏ.",
+          "彼らの家は大きいです。 - Nhà của họ rất lớn.",
+          "私たちの先生は親切です。 - Giáo viên của chúng tôi rất tốt bụng."
+        ],
+        "ko": [
+          "이것은 제 책입니다. - Đây là sách của tôi.",
+          "그녀의 차는 빨간색입니다. - Xe hơi của cô ấy màu đỏ.",
+          "그들의 집은 큽니다. - Nhà của họ rất lớn.",
+          "우리 선생님은 친절하세요. - Giáo viên của chúng tôi rất tốt bụng."
+        ],
+        "zh": [
+          "这是我的书。 - Đây là sách của tôi.",
+          "她的车是红色的。 - Xe hơi của cô ấy màu đỏ.",
+          "他们的房子很大。 - Nhà của họ rất lớn.",
+          "我们的老师很善良。 - Giáo viên của chúng tôi rất tốt bụng."
+        ]
+      },
+      "createdAt": "2024-01-01T00:07:00.000Z"
+    },
+    {
+      "id": 1704067680000,
+      "title": "There is/There are",
+      "patterns": {
+        "en": "There is/are + Noun + Location",
+        "ja": "場所 + に + 名詞 + が + あります/います",
+        "ko": "장소 + 에 + 명사 + 가 + 있습니다",
+        "zh": "地方 + 有 + 名词"
+      },
+      "examples": {
+        "en": [
+          "There is a cat in the garden. - Có một con mèo trong vườn.",
+          "There are many students in the class. - Có nhiều học sinh trong lớp.",
+          "There is some water in the bottle. - Có một ít nước trong chai.",
+          "There are three books on the table. - Có ba quyển sách trên bàn."
+        ],
+        "ja": [
+          "庭に猫がいます。 - Có một con mèo trong vườn.",
+          "教室に多くの学生がいます。 - Có nhiều học sinh trong lớp.",
+          "瓶に水があります。 - Có một ít nước trong chai.",
+          "テーブルの上に本が三冊あります。 - Có ba quyển sách trên bàn."
+        ],
+        "ko": [
+          "정원에 고양이가 있습니다. - Có một con mèo trong vườn.",
+          "교실에 많은 학생들이 있습니다. - Có nhiều học sinh trong lớp.",
+          "병에 물이 있습니다. - Có một ít nước trong chai.",
+          "테이블 위에 책이 세 권 있습니다. - Có ba quyển sách trên bàn."
+        ],
+        "zh": [
+          "花园里有一只猫。 - Có một con mèo trong vườn.",
+          "教室里有很多学生。 - Có nhiều học sinh trong lớp.",
+          "瓶子里有一些水。 - Có một ít nước trong chai.",
+          "桌子上有三本书。 - Có ba quyển sách trên bàn."
+        ]
+      },
+      "createdAt": "2024-01-01T00:08:00.000Z"
+    }
+  ],
+  "currentLanguage": "en",
+  "exportedAt": "2024-01-01T00:00:00.000Z",
+  "version": "2.0"
+} 
